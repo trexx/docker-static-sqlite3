@@ -1,7 +1,7 @@
 FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS build
 
 # Both values are maintained by .github/workflows/sqlite.yml
-ENV SQLITE_VERSION="3540100"
+ENV SQLITE_VERSION="3550000"
 ENV SQLITE_YEAR="2026"
 ADD https://www.sqlite.org/${SQLITE_YEAR}/sqlite-amalgamation-${SQLITE_VERSION}.zip /tmp
 
